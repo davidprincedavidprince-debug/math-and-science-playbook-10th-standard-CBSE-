@@ -105,7 +105,7 @@ UI_TEXT = {
 # ==========================================
 # 3. Page Configuration & Header
 # ==========================================
-st.set_page_config(page_title="Child Fund AI Playbook", layout="centered", page_icon="📚")
+st.set_page_config(page_title="AI Playbook", layout="centered", page_icon="📚")
 st.markdown("## 📚 10th Standard CBSE AI Playbook")
 st.info("**Prototype developed by Prince David Kirubakaran S**")
 st.markdown("---")
