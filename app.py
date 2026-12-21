@@ -107,7 +107,7 @@ UI_TEXT = {
 # ==========================================
 st.set_page_config(page_title="Child Fund AI Playbook", layout="centered", page_icon="📚")
 st.markdown("## 📚 10th Standard CBSE AI Playbook")
-st.info("**Prototype developed for Child Fund India by Prince David Kirubakaran S**")
+st.info("**Prototype developed by Prince David Kirubakaran S**")
 st.markdown("---")
 
 # ==========================================
